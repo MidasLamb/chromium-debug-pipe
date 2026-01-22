@@ -1,0 +1,9 @@
+[package]
+name = "chromium-debug-pipe"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+command-fds = "0.3.2"
+serde = "1.0.228"
+serde_json = "1.0.149"
